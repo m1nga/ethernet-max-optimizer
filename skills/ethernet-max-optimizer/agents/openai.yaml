@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ethernet MAX Optimizer"
+  short_description: "排查有线网络卡顿与丢包，对照满载延迟、网卡错误和上下行吞吐量"
+  default_prompt: "用 $ethernet-max-optimizer 检查这台机器的有线网络，找出影响延迟、稳定性和吞吐量的瓶颈，并给出可验证、可回退的优化方案。"
